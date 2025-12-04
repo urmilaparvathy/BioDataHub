@@ -1,0 +1,6 @@
+pandas
+GEOparse
+SQLAlchemy
+pyyaml
+tqdm
+requests

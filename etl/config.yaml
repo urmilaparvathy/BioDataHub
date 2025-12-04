@@ -1,0 +1,8 @@
+geo:
+  series:
+    - GSE68918
+  raw_dir: "data/raw"
+  processed_dir: "data/processed"
+
+database:
+  path: "db/biodatahub.db"

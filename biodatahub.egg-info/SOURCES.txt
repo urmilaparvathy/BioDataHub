@@ -1,0 +1,11 @@
+README.md
+pyproject.toml
+setup.cfg
+biodatahub/__init__.py
+biodatahub/cli.py
+biodatahub.egg-info/PKG-INFO
+biodatahub.egg-info/SOURCES.txt
+biodatahub.egg-info/dependency_links.txt
+biodatahub.egg-info/entry_points.txt
+biodatahub.egg-info/requires.txt
+biodatahub.egg-info/top_level.txt
