@@ -48,4 +48,53 @@ The `etl/` folder contains the Python scripts for downloading, cleaning, loading
 The CLI is in `scripts/`.  
 The SQLite database is stored in `db/`.
 
+## Basic usage
+
+After running the pipeline, the database file is created in `db/biodatahub.db`.  
+You can open it using sqlite:
+
+sqlite3 -header -column db/biodatahub.db
+
+sql
+Copy code
+
+A few simple queries:
+
+```sql
+SELECT COUNT(*) FROM studies;
+SELECT COUNT(*) FROM samples;
+
+SELECT study_id, COUNT(*)
+FROM samples
+GROUP BY study_id;
+
+SELECT sample_id, organism
+FROM samples
+LIMIT 10;
+
+## Install and use
+
+To install the project in editable mode:
+
+pip install -e .
+
+This creates a command called `biodatahub` inside the virtual environment.
+
+To see the available commands:
+biodatahub --help
+
+
+Typical usage:
+
+
+
+biodatahub fetch
+biodatahub clean
+biodatahub load
+biodatahub validate
+biodatahub run-all
+
+
+`run-all` runs the full pipeline from downloading GEO data to building and checking the database.
+
 
